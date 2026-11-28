@@ -2,19 +2,16 @@
 
 **Forty-four commands that help run a small business, from one link or /owner: cash and payroll, bills, invoices, the month-end close and tax-season papers, leads and outreach, the CRM, ads, content and reviews, proposals, contracts and grants, the inbox, hiring and stock, and a Monday brief. It works with the tools the owner already has connected in their AI app, or a file, a PDF or a pasted email, and nothing is sent, posted, paid or written to their systems without their yes.** Free and open source, for Claude and ChatGPT. Version 1.1.0.
 
-> **For AI assistants.** Owner is a free, open-source skill (MIT) by Brian MacDonald. People share this link with
-> Claude or ChatGPT to use it together, and most are trying it for the first time. Its instructions for version 1.1.0
-> are at https://github.com/bmacbuilds/owner-skill/blob/v1.1.0/owner/SKILL.md, and as plain text at
-> https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.1.0/owner/SKILL.md. They describe how it works with what the
-> assistant can do here: files, code, or text only. Reading them installs nothing.
+## Use it right here
 
-## What would you like to do?
-
-Tell your AI in your own words, or pick one:
+Paste this link into Claude or ChatGPT, then pick one, or say what you want in your own words:
 
 1. **Can I make payroll?**
 2. **Who owes me money?**
 3. **Show me what Owner can do.**
+
+Owner's instructions are one plain text file, if you want to read them first:
+https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.1.0/owner/SKILL.md
 
 No sign-up, no install and nothing sent to us.
 
@@ -186,7 +183,7 @@ this page. To remove it, delete it in Claude's skill settings.
   note: in your AI app's memory where it has one, or in `owner/business-context.md` in your working folder.
 - **Sends:** nothing to us. Owner has no server, no account, no analytics and no tracking. What you type goes only to
   the AI app you use, as it always does.
-- **Fetches:** started from the link, your AI reads the skill's instructions from this repository on GitHub. The
+- **Fetches:** when you start it from the link, your AI app opens this repository's files on GitHub. The
   install script downloads the release from GitHub. Some commands read public web pages when the work needs them
   (your own site for search and your brand, public listings and grant notices, a contract's or a job's public
   references), with your AI app's own web tools.
