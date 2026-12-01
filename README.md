@@ -4,11 +4,11 @@ Help running a small business, in Claude or ChatGPT: cash and payroll, bills, in
 
 ## What would you like to do?
 
-1. **Check I can make payroll.** Your bank balance and what payroll costs are enough to start.
-2. **Chase the money I am owed.** Paste your unpaid invoices, or the names and amounts.
-3. **Go through my bills.** Paste them, or a list of what is due.
+1. **Check I can make payroll.** Your bank balance and what payroll costs are enough to start. It works it out; nothing is paid.
+2. **Chase the money I am owed.** Paste your unpaid invoices, or the names and amounts. It drafts the reminders; nothing is sent until you say yes.
+3. **Go through my bills.** Paste them, or a list of what is due. It sorts them; nothing is paid until you say yes.
 4. **Show me what Owner can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.2.0/owner/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.3.0/owner/SKILL.md
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
