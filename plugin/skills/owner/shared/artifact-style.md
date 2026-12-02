@@ -391,8 +391,9 @@ colors, or the dark-mode block) recolors the whole page correctly.
 
 ## Reference build
 
-`reference/artifact-example.html` in this directory is a complete working
-page using every component above, for copying structure from directly.
+`reference/artifact-example.html` in this directory (the full install has it,
+not this plugin) is a complete working page using every component above, for
+copying structure from directly.
 One caveat when copying: the example is a standalone file with a full
 doctype/head/body skeleton so it opens in a browser. When the publishing
 surface wraps content in its own document skeleton (the Artifact tool does),

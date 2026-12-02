@@ -24,11 +24,10 @@ No `tests/` directory. This plugin doesn't use them, and a link to one that does
 name: <matches the folder exactly — lowercase, hyphens, no underscores>
 description: >
   <What it does, then when to trigger it. Third person. One paragraph.>
-allowed-tools: Read, WebFetch
 ---
 ```
 
-`allowed-tools` pre-approves tools; it does not grant new ones. Declare only what the skill's steps use — `Read, WebFetch` covers a skill that reads files and fetches pages. Never add `Bash` to a skill that does not run a shell command.
+Add an `allowed-tools` line under `description` only when the skill needs one. It pre-approves tools; it does not grant new ones. Declare only what the skill's steps use — `Read, WebFetch` covers a skill that reads files and fetches pages. Never add `Bash` to a skill that does not run a shell command.
 
 Only these fields are safe: `name`, `description`, `allowed-tools`, `license`, `metadata`, `compatibility`, `version`. Anything else risks the parser rejecting it.
 

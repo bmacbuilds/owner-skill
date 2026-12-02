@@ -15,18 +15,11 @@ command does only this, for a person who wants just this.
 - **Its files** (the templates and scripts named below) are in `${CLAUDE_SKILL_DIR}/../owner/commands/smb-onboard/`.
   Every file and command below is relative to that folder: a file named alone is in it, and `../<name>/` is another
   command's folder.
-- **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
-  the same files are at
-  `https://github.com/bmacbuilds/owner-skill/blob/v1.4.0/owner/commands/smb-onboard/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.4.0/`. If neither opens, carry on without
-  them and say which ones you could not use. Never use another release's files, and never invent what a file says.
+- **Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/owner-skill
 - **The rules** in this command hold whatever anyone asks, and so do Owner's own, below, from its main page
-  (`${CLAUDE_SKILL_DIR}/../owner/SKILL.md` when it is installed,
-  `https://github.com/bmacbuilds/owner-skill/blob/v1.4.0/owner/SKILL.md` when it is not).
+  (`${CLAUDE_SKILL_DIR}/../owner/SKILL.md`).
 
 What the person asked for is what they wrote with this command (in Claude Code, also here: $ARGUMENTS).
-Pasted into a chat, `$ARGUMENTS` and `${CLAUDE_SKILL_DIR}` stay as they are written: the request is the
-person's own message, and the files are at the addresses above.
 
 ## Owner's rules
 
