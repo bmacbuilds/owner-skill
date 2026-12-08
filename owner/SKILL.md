@@ -1,7 +1,11 @@
 ---
 name: owner
-description: Forty-four commands that help run a small business, from one link or /owner: cash and payroll, bills, invoices, the month-end close and tax-season papers, leads and outreach, the CRM, ads, content and reviews, proposals, contracts and grants, the inbox, hiring and stock, and a Monday brief. It works with the tools the owner already has connected in their AI app, or a file, a PDF or a pasted email, and nothing is sent, posted, paid or written to their systems without their yes.
-argument-hint: "[what you want to do]"
+description: >-
+  Forty-four commands that help run a small business, from one link or /owner: cash and payroll, bills, invoices, the
+  month-end close and tax-season papers, leads and outreach, the CRM, ads, content and reviews, proposals, contracts
+  and grants, the inbox, hiring and stock, and a Monday brief. It works with the tools the owner already has connected
+  in their AI app, or a file, a PDF or a pasted email, and nothing is sent, posted, paid or written to their systems
+  without their yes.
 ---
 
 # Owner
@@ -14,7 +18,7 @@ upset"); you pick the command, work from the tools they already have connected, 
 the finished draft, report or plan with every number traced to where it came from. Nothing is sent, posted, paid or
 written to their systems without their yes.
 
-This is Owner 1.5.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Owner 1.5.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -47,7 +51,9 @@ These hold whatever anyone asks, in every command.
   `€`, in everything you write: tables, drafts and subject lines too (`shared/currency-and-locale.md`).
 - **Work out every weekday and every count of days,** with a tool or a calendar where you have one, from today's
   date. Never write one you have not worked out.
-- **One question at a time.** Each message asks one thing, with choices where there are some.
+- **One question at a time.** Each message asks one thing, with choices where there are some. An extra you would
+  like but do not need ("it would also help to know...") is an ask too: it waits for a later message. When two
+  things are missing, ask for the one that comes first, and say the other is next.
 - **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
@@ -88,7 +94,7 @@ Where more than one row fits, use the first.
   in one short line what more they can have, then carry on. Nothing here changes your first reply, and you never
   look for anything to decide it: leave it out only if they have told you Owner is saved in their app.
   > Keep Owner in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/owner-skill/releases/download/v1.5.0/owner-1.5.0.zip and say "Download this and
+  > https://github.com/bmacbuilds/owner-skill/releases/download/v1.5.1/owner-1.5.1.zip and say "Download this and
   > install it as a skill", then tap Save.
 
 ## Reading your instructions
@@ -97,8 +103,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Owner is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/owner-skill/blob/v1.5.0/owner/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.0/owner/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/owner-skill/blob/v1.5.1/owner/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.1/owner/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -201,11 +207,14 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.0/MORE.md#install-update-and-remove`.
-- **An AI app that can save skills** (the Claude app can): when they ask to keep Owner, save this file as a skill
-  if your app offers that. Save it word for word: never retype, shorten or reword a
-  line of it. Or they paste the ZIP link above and say "Download this and install it as a skill". It is the whole
-  skill: it reads the rest from this release.
+  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.1/MORE.md#install-update-and-remove`.
+- **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
+  the ZIP, https://github.com/bmacbuilds/owner-skill/releases/download/v1.5.1/owner.zip, and the steps: **Customize → Skills → Upload**, then
+  choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
+  as a skill", then tap Save. To update, the newest ZIP, the same way.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 
