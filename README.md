@@ -11,8 +11,60 @@ Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
 3. **Go through my bills.** Paste them, or a list of what is due. It sorts them; nothing is paid until you say yes.
 4. **Show me what Owner can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.1/owner/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.2/owner/SKILL.md
 
 **What it sends:** nothing to us. Owner has no server, no account, no analytics and no tracking.
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
+
+<!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
+## Every command
+
+Owner is one skill, `/owner`, and each of its 44 commands also works on its own: type the command, or say the words. In a chat with Owner, say "help" to see this list.
+
+| Command | Or say |
+|---|---|
+| `/owner-ap-processor` | Go through my bills |
+| `/owner-cash-flow-snapshot` | Cash forecast |
+| `/owner-close-month` | Close the books |
+| `/owner-invoice-chase` | Who owes me money? |
+| `/owner-month-end-prep` | Reconcile my books for the month |
+| `/owner-pay-the-bills` | Pay the bills |
+| `/owner-payroll-prep` | Get payroll ready |
+| `/owner-plan-payroll` | Can I make payroll? |
+| `/owner-report-builder` | Build me a report |
+| `/owner-report-pack` | My recurring reports, on schedule |
+| `/owner-tax-prep` | Taxes |
+| `/owner-tax-season-organizer` | Get my tax papers ready for my accountant |
+| `/owner-call-list` | Who should I call? |
+| `/owner-crm-autopilot` | Update the CRM |
+| `/owner-grow-pipeline` | Fill my funnel |
+| `/owner-lead-finder` | Find me customers |
+| `/owner-lead-triage` | Which leads should I call today? |
+| `/owner-outreach-composer` | Write this outreach |
+| `/owner-reactivate` | Win back quiet customers |
+| `/owner-speed-to-lead` | Answer my new leads |
+| `/owner-ad-manager` | How are my ads doing? |
+| `/owner-canva-creator` | Run this brief |
+| `/owner-content-strategy` | What should I promote? |
+| `/owner-growth-pulse` | Is my marketing working? |
+| `/owner-marketing-monday` | Weekly growth brief |
+| `/owner-review-reputation` | What are customers saying? |
+| `/owner-seo-ai-visibility` | Help my SEO |
+| `/owner-social-content-engine` | Make the content |
+| `/owner-contract-review` | Review this contract |
+| `/owner-grant-rfp-writer` | Find grants and government bids |
+| `/owner-proposal-builder` | Quote this job |
+| `/owner-ticket-deflector` | A customer is upset |
+| `/owner-hiring-screener` | Screen these applications |
+| `/owner-inbox-manager` | Go through my email |
+| `/owner-inventory-planner` | What should I reorder? |
+| `/owner-job-post-builder` | Write a job post |
+| `/owner-restock` | Reorder |
+| `/owner-business-pulse` | Brief me |
+| `/owner-monday-brief` | Monday brief |
+| `/owner-smb-onboard` | Get me started |
+| `/owner-smb-router` | What can you do? |
+| `/owner-brand-style` | Update my brand |
+| `/owner-build-agent` | Automate this |
+| `/owner-build-connector` | Connect a tool that has no connector |
