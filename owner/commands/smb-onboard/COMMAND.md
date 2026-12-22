@@ -11,7 +11,7 @@ description: >-
   started," "what can you do," "I'm new to this," or is in their first session.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # SMB Onboard
 
 ## Quick start
@@ -41,7 +41,7 @@ User: "get me started"
 
 5. **Store context.** Show the owner the full profile before writing. Wait for explicit approval. Write the block to the Cowork session memory directory under the heading `## Business context` using the exact format in [reference/onboard-checklist.md](reference/onboard-checklist.md). If a memory file already exists, update only the `## Business context` section — do not touch other content. Confirm: *"Saved. Every skill from here will know your business."*
 
-6. **Deliver the welcome page.** At the end of onboarding, render a welcome page as an HTML artifact using the house artifact style (`../../shared/artifact-style.md`) — and apply the brand just captured, so the first page they ever see is already in their colors. This doubles as the brand preview: if it looks wrong, they say so once and it is fixed in the stored profile. It shows the owner's stack: the tools now connected, plus their starting five skills, each with its exact trigger phrase. This is additive; the conversation still closes in chat.
+6. **Deliver the welcome page.** At the end of onboarding, render a welcome page as an HTML artifact using the house artifact style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat) — and apply the brand just captured, so the first page they ever see is already in their colors. This doubles as the brand preview: if it looks wrong, they say so once and it is fixed in the stored profile. It shows the owner's stack: the tools now connected, plus their starting five skills, each with its exact trigger phrase. This is additive; the conversation still closes in chat.
 
 7. **Set the weekly cadence.** Propose: *"Each Monday, just say 'weekly check-in' and I'll pull a snapshot of your numbers, flag anything urgent, and remind you what's due."* If they prefer a different phrase or day, store it in the profile. If tools are connected, name one skill the owner can try right now. If the owner declined to connect tools, name two or three skills they can try once connected — include the exact trigger phrase for each.
 

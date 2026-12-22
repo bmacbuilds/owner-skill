@@ -15,7 +15,7 @@ description: >-
   for it whenever outreach copy is the deliverable, even for a single message.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Outreach Composer
 
 Write outreach the owner would actually send under their own name.
@@ -84,7 +84,7 @@ Show the full sequence before anything queues. Follow `reference/output_template
 
 Present message one in full, then the rest of the sequence with subject lines and the angle each takes. Owners want to read the first one closely and skim the shape of the rest.
 
-**Deliver per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+**Deliver per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** an HTML page in the house style — one card per prospect or sequence, each message as a copy block so any single message can be copied and sent by hand.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why.

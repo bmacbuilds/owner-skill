@@ -16,7 +16,7 @@ description: >-
   grant," or "help me write the proposal narrative."
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Grant and RFP Writer
 
 Find the opportunities worth pursuing, kill the ones that are not, and draft the rest from what the organization has actually done.
@@ -118,7 +118,7 @@ Keep the pipeline visible: pursuing, submitted, won, lost, no-bid, with the reas
 
 When the run produces an opportunity screen or pipeline review (Steps 2–3),
 render it as an HTML artifact using the house style
-(`../../shared/artifact-style.md`) — additive to the short chat answer,
+(`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat) — additive to the short chat answer,
 never a wall of markdown. Components: the filter funnel as one compact line
 (N surfaced → N killed on eligibility → N to review); each opportunity as a
 row with a decision pill — go (good), watching (warn), no-bid (neutral) —

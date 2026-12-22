@@ -16,7 +16,7 @@ description: >-
   "write me a new ad," "who should I be targeting," or "the ad guy quit."
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Ad Manager
 
 Turn ad spend into a decision the owner can make in two minutes, then make the change for them once they say yes.
@@ -99,7 +99,7 @@ In CSV mode, produce the same block as instructions: the exact screen, the exact
 
 Set the check-back date when the change is made, and say what would make it a mistake. A change nobody revisits is indistinguishable from a guess.
 
-Render the analysis as an artifact alongside the chat answer, never instead of it, using the house style (`../../shared/artifact-style.md`): stat tiles for total spend and return with a plain-English context line, a per-campaign table with a verdict pill on each row (good / warn / critical, or "no tracking" in neutral), and a recommended-change panel per recommendation carrying its absolute dollar impact — for example "saves USD 1,400 a month."
+Render the analysis as an artifact alongside the chat answer, never instead of it, using the house style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat): stat tiles for total spend and return with a plain-English context line, a per-campaign table with a verdict pill on each row (good / warn / critical, or "no tracking" in neutral), and a recommended-change panel per recommendation carrying its absolute dollar impact — for example "saves USD 1,400 a month."
 
 ## Closing offer
 

@@ -5,7 +5,7 @@ description: >-
   Runs the owner's Monday morning briefing as a two-link chain — business-pulse for the cross-connector snapshot of cash, sales, and pipeline, and report-builder for any saved KPI reports the owner has already defined — then reads the week ahead straight from Calendar and mail and merges all three parts into a single one-page Monday document, delivered per the owner's stored output preference. Requires no connectors and degrades gracefully, building from whatever of the ledger (MYOB, NetSuite, QuickBooks, Xero, or Zoho Books), Calendar, DocuSign, Expensify, Gmail or M365, HubSpot, PayPal, Ramp, RingEx Chat, Shopify, Slack, Stripe, and TikTok Ads is connected, or from pasted and uploaded data when none are. Trigger on "Monday brief," "start my week," "what do I need to know this week," "weekly briefing," "catch me up before Monday," or when the owner schedules a recurring start-of-week update.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation; a copy goes to a connected drive only after their yes. -->
 Run the Monday briefing chain. Three skills, one document. The owner should read it in under two minutes and know exactly what their week is.
 
 Parse arguments:
@@ -59,13 +59,13 @@ Example close, Okonkwo Mechanical: "The one thing: Rosewood's USD 12,400 invoice
 
 ## Step 5 — Deliver, save, and optionally post
 
-**Deliver per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+**Deliver per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
-- **Visual artifact (the default):** publish the merged brief as a one-page HTML document in the house style — sections for cash, sales, pipeline, the week ahead, and the one thing. Cash, sales, and pipeline headline numbers are stat tiles with their comparisons as context lines; saved-report findings fold in as table rows with tabular-nums; watch-list items carry status pills (warn or critical); the one thing closes the page in its own panel; missing sources go in one quiet footer line. The artifact is additive — the short answer still lands in chat. A markdown dump in chat is the fallback only when artifacts are unavailable, and say so when it happens.
+- **Visual artifact (the default):** render the merged brief as a one-page HTML document in the house style — sections for cash, sales, pipeline, the week ahead, and the one thing. Cash, sales, and pipeline headline numbers are stat tiles with their comparisons as context lines; saved-report findings fold in as table rows with tabular-nums; watch-list items carry status pills (warn or critical); the one thing closes the page in its own panel; missing sources go in one quiet footer line. The artifact is additive — the short answer still lands in chat. A markdown dump in chat is the fallback only when artifacts are unavailable, and say so when it happens.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why.
 - **Best for skill:** use the visual artifact — the brief is read once, on Monday, in under two minutes.
 
-Also save a copy to `--save-to` as `monday-brief-YYYY-MM-DD.md` for the owner's records. Saving is automatic — it is the owner's own drive; the artifact is what gets handed to them.
+Also save a copy as `monday-brief-YYYY-MM-DD.md` in the owner's working folder, for their records. A copy in their connected drive (`--save-to files`) is an upload: name the file and the folder, and wait for the owner's yes in this conversation. The artifact is what gets handed to them.
 
 If `--post` is set, post the one thing and the top-line numbers only, with a link to the file, and **wait for explicit approval before publishing.** If the brief carries an unflattering number — a cash drop, a deal slipping — say so and ask before posting to any channel with non-leadership members.
 

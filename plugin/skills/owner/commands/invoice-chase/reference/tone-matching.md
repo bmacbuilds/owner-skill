@@ -1,4 +1,4 @@
-<!-- Changed for Owner 1.1 (2026-11-28): scoring names the connected ledger or the owner's own history, the subject lines carry the currency code where they had a bare $, and a detail the owner has not given is left as a gap, never guessed. Changed for Owner 1.5.4 (2026-12-22): a subject line writes the amount as the owner writes it to customers, with the currency code only where that customer pays in another currency. -->
+<!-- Changed for Owner 1.1 (2026-11-28): scoring names the connected ledger or the owner's own history, the subject lines carry the currency code where they had a bare $, and a detail the owner has not given is left as a gap, never guessed. Changed for Owner 1.5.5 (2026-12-22): a subject line writes the amount as the owner writes it to customers, with the currency code only where that customer pays in another currency. -->
 # Tone Matching
 
 Scoring logic and email tone guidelines for invoice-chase.

@@ -12,7 +12,7 @@ description: >-
   unpaid invoices.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.1 (2026-11-28): with nothing connected it also asks, one at a time, for the last 14 days of payments and who usually pays late, the mail question is skipped when no mail is connected, and scoring names the connected ledger, not QuickBooks alone. Changed for Owner 1.5.4 (2026-12-22): each reminder is handed back ready to send, with a link that opens it in the owner's own mail app, and a detail the owner has not given is left out, with no gap in brackets. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.1 (2026-11-28): with nothing connected it also asks, one at a time, for the last 14 days of payments and who usually pays late, the mail question is skipped when no mail is connected, and scoring names the connected ledger, not QuickBooks alone. Changed for Owner 1.5.5 (2026-12-22): each reminder is handed back ready to send, with a link that opens it in the owner's own mail app, and a detail the owner has not given is left out, with no gap in brackets. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation; it asks the name to sign with, says what the first drafts lack, and adds a call script and a text version. -->
 # Invoice Chase
 
 ## Quick start
@@ -88,9 +88,9 @@ Do not ask again on subsequent runs. Stripe is not a setup question: when it is 
 
 ## No connectors at all
 
-Still works. Ask, one at a time: for the AR aging report as a CSV upload (or the overdue invoices typed in), then for the payments received in the last 14 days, then who usually pays late. Score and draft from those, and hand the reminders back for manual send. Same tone-matching, same output — one extra step for the owner.
+Still works. Ask, one at a time: for the AR aging report as a CSV upload (or the overdue invoices typed in, with the name to sign the reminders with), then for the payments received in the last 14 days, then who usually pays late. Score and draft from those, and hand the reminders back for manual send. Same tone-matching, same output — one extra step for the owner.
 
-Hand each reminder back ready to send: no blanks in brackets, and, in a chat, a link under it that opens it in the owner's own mail app, `[Open this email, ready to send](mailto:?subject=...&body=...)`, with the subject and body percent-encoded (a space is `%20`, a new line `%0A`, `#` is `%23`, `&` is `%26`) and the customer's address after `mailto:` when the owner gave it. A reminder that changes gets a new link. Say once that a link only opens a draft: the owner presses send, and nothing has gone out.
+Hand each reminder back ready to send: no blanks in brackets, and, in a chat, a link under it that opens it in the owner's own mail app, `[Open this email, ready to send](mailto:?subject=...&body=...)`, with the subject and body percent-encoded (a space is `%20`, a new line `%0A`, `#` is `%23`, `&` is `%26`) and the customer's address after `mailto:` when the owner gave it. A reminder that changes gets a new link. Say once that a link only opens a draft: the owner presses send, and nothing has gone out. Under the first drafts, say in one line what is not in them yet, naming only what is missing: "Not in these yet: your name, their email address, a currency sign. Tell me any of them and I'll put it in every draft." Where a reminder comes with advice to call the customer as well, give the call in three lines, with no blanks in brackets: who is calling about which invoice; the ask, with the amount and the date; what happens next. Where the owner texts their customers, or asks for it, give each reminder as a text too: two or three sentences, no subject, signed with their name.
 
 ## More sources
 
@@ -111,7 +111,7 @@ Reminders go out under the owner's name, so read [the shared voice profile](../.
 
 ## Output
 
-**Deliver the reminder batch per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+**Deliver the reminder batch per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the chase as an HTML page in the house style — total outstanding as the lead stat tile, each customer a row with amount in tabular-nums, days overdue, tone score, and a possibly-paid pill where it applies. **Each drafted reminder is a copy block** so the owner can copy any single email and send it by hand.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why.

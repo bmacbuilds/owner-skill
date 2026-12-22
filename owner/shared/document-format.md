@@ -1,4 +1,4 @@
-<!-- Changed for Owner 1.0 (2026-11-27): a path to another command's notes names its folder under commands/. -->
+<!-- Changed for Owner 1.0 (2026-11-27): a path to another command's notes names its folder under commands/. Changed for Owner 1.5.5 (2026-12-22): a page, a link, a Notion page, a Canva Doc or a copy in a drive is made outside the chat only after the owner's yes in that conversation. -->
 # Document format preference — plugin-wide default and override
 
 **Scope:** skills that hand the owner a document meant to leave the
@@ -20,20 +20,21 @@ for skill`; the six choices below map onto them in that order:
 Six options, asked as multiple choice:
 
 - **A styled page here (HTML artifact)** — the default, and what most owners
-  want most of the time. Easy to view, easy to share a link to, nothing to
-  download.
+  want most of the time. Easy to view: a file in their folder, or a page shown
+  in the chat. A link to share means putting it online, which waits for the
+  owner's yes in that conversation (`shared/artifact-style.md`).
 - **Word documents (.docx)** — for owners who print, email as attachments, or
   need to hand-edit in Word before sending.
 - **Plain markdown or text files** — for owners pasting content into their
   own tools (a job board, an ATS, a CMS) rather than sending a file as-is.
 - **Notion pages** — the document is created as a page via the Notion
   connector, in a destination the owner names, never overwriting an existing
-  page. If Notion is not connected this run, say so and fall back to the HTML
+  page, and only after the owner's yes in that conversation. If Notion is not connected this run, say so and fall back to the HTML
   artifact; do not block the deliverable. The write rules are the same ones
   `shared/artifact-style.md` sets for the `notion` preference.
 - **Canva Docs** — the document is created as a Canva Doc via the Canva
   connector, a new design each run, named with the date, content placed
-  verbatim. If Canva is not connected this run, say so and fall back to the
+  verbatim, and only after the owner's yes in that conversation. If Canva is not connected this run, say so and fall back to the
   HTML artifact; do not block the deliverable. The write rules and the
   content limits (no tables, charts, or links in a Canva Doc) are the ones
   `shared/artifact-style.md` sets for the `canva` preference.

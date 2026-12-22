@@ -16,7 +16,7 @@ description: >-
   owner describes the customer they want rather than asking for a list.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Lead Finder
 
 Turn "I need more customers" into a ranked list of named companies and people, with a reason attached to each one.
@@ -97,7 +97,7 @@ If the owner declines or there is no CRM, the XLSX is the deliverable and that i
 
 ## Output
 
-**Deliver the ranked list per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+**Deliver the ranked list per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the list as an HTML page in the house style — list size and top-ten as the header, each lead a row with fit, signal, the one-line reason, and an inferred pill on unverified contacts. The XLSX with every enrichment column is still offered alongside as the working file — it is data, not a second deliverable.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why.

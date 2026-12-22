@@ -15,7 +15,7 @@ description: >-
   readily as for a whole morning's backlog.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Inbox Manager
 
 Turn the inbox into a short list of decisions, not a pile of mail.
@@ -84,7 +84,7 @@ Say the handoff happened in the digest — and say what the owner does next: whe
 
 Present the digest in the format in `reference/digest_format.md` — but as the owner's preferred output, not a wall of chat text. Check the `## Business context` block's `Output preference` (per the shared style guide's rule):
 
-- **Visual artifact (the default):** render the digest as an HTML page using the house artifact style (`../../shared/artifact-style.md`). The headline is the title line; needs-you items are a ranked list with consequence lines; drafted replies are a table (recipient, subject, one-line summary); handoffs are chips with their next-step captions; the handled count closes with its category line. **Every draft's full text renders as a copy block** — the style guide's copy-button component — so the owner can copy any reply and send it by hand if they'd rather not approve a batch send. Chat keeps only the headline and the approval question.
+- **Visual artifact (the default):** render the digest as an HTML page using the house artifact style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat). The headline is the title line; needs-you items are a ranked list with consequence lines; drafted replies are a table (recipient, subject, one-line summary); handoffs are chips with their next-step captions; the handled count closes with its category line. **Every draft's full text renders as a copy block** — the style guide's copy-button component — so the owner can copy any reply and send it by hand if they'd rather not approve a batch send. Chat keeps only the headline and the approval question.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why.
 
 Either way, nothing sends without the approval below.

@@ -11,7 +11,7 @@ description: >-
   "check the payment terms," or uploads/forwards a contract or legal agreement.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Contract Review
 
 ## Where this skill sits
@@ -120,7 +120,7 @@ User: "Review this MSA and flag anything I should push back on."
 
    **Close with the attorney-review line** — a final bullet saying this is a business read, not legal advice, and naming which specific flags are worth an attorney's hour before signing. Every summary ends this way, including clean ones.
 
-5. **Render the review as an artifact** — alongside the chat summary, never instead of it, build an HTML page using the house style (`../../shared/artifact-style.md`): findings grouped by severity tier with a status pill on each (critical for red flags, warn for yellow, good for clean categories), a plain-English risk table quoting each clause with the suggested fix beside it, and the attorney-review line in the footer area. The redline DOCX in the next step stays a separate deliverable.
+5. **Render the review as an artifact** — alongside the chat summary, never instead of it, build an HTML page using the house style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat): findings grouped by severity tier with a status pill on each (critical for red flags, warn for yellow, good for clean categories), a plain-English risk table quoting each clause with the suggested fix beside it, and the attorney-review line in the footer area. The redline DOCX in the next step stays a separate deliverable.
 
 6. **Export redline DOCX** — After presenting the summary, offer to export a redlined DOCX with the suggested changes marked up. Use the `docx` skill to generate a Word document that:
    - Preserves the original contract structure

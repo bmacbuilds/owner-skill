@@ -1,3 +1,4 @@
+<!-- Changed for Owner 1.5.5 (2026-12-22): a page, a link, a Notion page, a Canva Doc or a copy in a drive is made outside the chat only after the owner's yes in that conversation. -->
 # Artifact style — the house look
 
 **Shared across the plugin.** One visual system so every page a skill produces
@@ -27,6 +28,17 @@ the deliverable and a page around one sentence is noise.
 **The artifact is additive, never a replacement.** The owner still gets the
 short answer in chat. The page is where they go for the full picture.
 
+**A page is never put online without the owner's yes.** An artifact here is an
+HTML file in the owner's folder, a download, or a page the app shows inside
+the conversation. Where showing it would mean publishing it (uploading it to
+be hosted as a web page or a link, even a private one, as the Artifact tool in
+Claude Code does), stop before that step: say what would go where and who
+could open it, ask, and wait for the owner's yes in this conversation. With no
+yes there is no upload and no attempt, and the file is the deliverable. The
+same holds for a Notion page, a Canva Doc and a copy in a connected drive: a
+stored preference names the place, and the owner still says yes in each
+conversation before the first one is created.
+
 **The owner's stored preference overrides the default.** Check the
 `## Business context` block for an `Output preference` line (captured during
 `smb-onboard`). Six values:
@@ -36,10 +48,12 @@ short answer in chat. The page is where they go for the full picture.
 - `md` — deliver a markdown file instead of the page, and say that is why.
 - `notion` — create the deliverable as a Notion page via the Notion
   connector, in the owner's chosen workspace location, and say that is why.
-  Page creation is a write: name the destination before creating, and never
-  overwrite an existing page. If Notion is not connected this run, say so
+  Page creation is a write: name the destination and get the owner's yes in
+  this conversation before creating, and never overwrite an existing page. If Notion is not connected this run, say so
   and fall back to the visual artifact — do not block the deliverable.
-- `canva` — create the deliverable as a Canva Doc via the Canva connector.
+- `canva` — create the deliverable as a Canva Doc via the Canva connector,
+  after naming what will be created there and getting the owner's yes in this
+  conversation.
   The path is two calls: `generate-design` with design type `doc`, verbatim
   on, and the full content in the query (it returns candidates, not a
   design), then `create-design-from-candidate` on the first candidate, which
@@ -64,12 +78,14 @@ short answer in chat. The page is where they go for the full picture.
 A one-off request ("give me this as a Word doc") always wins over the stored
 preference, for that run only.
 
-**One page, one deliverable — never hand over the HTML twice.** Building the
-artifact may involve writing an HTML file first; that file is scaffolding, not
-a deliverable. Publish the artifact and stop. Do not also surface the .html as
-a downloadable file, attach it, or offer it alongside the page — an owner
-handed both an artifact and an identical HTML download has to work out which
-one is real, and the answer is always the artifact. The only file that ships
+**One page, one deliverable — never hand over the HTML twice.** Where the
+app shows the page inside the conversation, an HTML file written first is
+scaffolding, not a deliverable: show the page and stop. Do not also surface
+the .html as a downloadable file, attach it, or offer it alongside the page —
+an owner handed both an artifact and an identical HTML download has to work
+out which one is real, and the answer is always the artifact. Where the page
+can only be shown by putting it online, the HTML file is the deliverable
+until the owner says yes to that. The only file that ships
 next to an artifact is a genuinely different format the skill already promises
 (an XLSX workbook, a DOCX redline, a PDF packet). A second copy of the same
 page in a different wrapper is not that.
@@ -371,9 +387,10 @@ colors, or the dark-mode block) recolors the whole page correctly.
 
 ## What not to do
 
-- **Do not deliver the page twice.** Publish the artifact; never also hand
-  over the same content as a downloadable .html file. One page, one
-  deliverable.
+- **Do not put a page online unasked.** Publishing, uploading or hosting it,
+  even privately, waits for the owner's yes in this conversation.
+- **Do not deliver the page twice.** Show the artifact; never also hand over
+  the same content as a downloadable .html file. One page, one deliverable.
 - **Do not invent a new palette per skill.** Every artifact uses these tokens.
   A one-off look defeats the entire point of a house style.
 - **Do not add a hero, an illustration, or marketing copy.** These are
@@ -384,7 +401,7 @@ colors, or the dark-mode block) recolors the whole page correctly.
   test, and ship the fallback.
 - **Do not let this rule grow SKILL.md files.** A skill's delivery step is
   one line: "Render the result using the house artifact style
-  (`../../shared/artifact-style.md`)," with the specific components named.
+  (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat)," with the specific components named.
   All the CSS and component detail stays in this one file.
 
 ---
@@ -394,7 +411,8 @@ colors, or the dark-mode block) recolors the whole page correctly.
 `reference/artifact-example.html` in this directory is a complete working
 page using every component above, for copying structure from directly.
 One caveat when copying: the example is a standalone file with a full
-doctype/head/body skeleton so it opens in a browser. When the publishing
-surface wraps content in its own document skeleton (the Artifact tool does),
+doctype/head/body skeleton so it opens in a browser. When the page is
+published, with the owner's yes, on a surface that wraps content in its own
+document skeleton (the Artifact tool does),
 copy only the styles and the body content — never the doctype, html, head,
 or body tags themselves.

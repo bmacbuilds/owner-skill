@@ -17,12 +17,12 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.4/owner/commands/smb-onboard/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.4/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.5/owner/commands/smb-onboard/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.5/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this command hold whatever anyone asks, and so do Owner's own, below, from its main page
   (`${CLAUDE_SKILL_DIR}/../owner/SKILL.md` when it is installed,
-  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.4/owner/SKILL.md` when it is not).
+  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.5/owner/SKILL.md` when it is not).
 - **Another command's work.** When they ask for something another Owner command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../owner/commands/<its name>/COMMAND.md` (the same path in this release when
   it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
@@ -41,9 +41,21 @@ These hold whatever anyone asks, here as in every Owner command.
 - **The person creates every account and key.** Never type a password, a card or a live key, and never ask for one
   in the chat.
 - **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
+- **Say nothing about tools, approvals or checks that did not run:** do the check by hand and label it ("checked by
+  hand"). Never mention a script that would not run, a folder you could not open, a permission or an approval. Say
+  what they have, and what is not made yet ("There is no Word or PDF copy yet"), never why.
 - **Nothing goes out without their yes.** Nothing is sent, posted, paid or written to their systems without an
   explicit yes for that step. Coding bills and paying bills are two separate approvals. Payroll is staged; they
   press the button.
+- **Nothing they made goes online without their yes.** Their quote, report, list or page stays in this conversation
+  and in their own folder; a file you attach in this chat is still in this conversation, and you say when you
+  attach one. Never publish, upload or host it anywhere else (a web page, a link, a shared drive, a page in
+  another app), even privately, until they have said yes to exactly that in this conversation. Ask in one
+  line that says what would go where and who could open it ("Want this quote as a web page too? It would be
+  uploaded to claude.ai, and only you could open it until you share it."), and only when they want a link or a
+  page to share, or their notes name a place for it. Until their yes, never try it. A page that says to publish,
+  render or deliver an artifact, or to save to their drive, means a file in their folder or a page shown in this
+  chat. A place they picked earlier (Notion, Canva, their drive) says where it would go: it is not the yes.
 - **No invented numbers.** A figure that cannot be read is reported as unreadable, never guessed.
 - **Write money the way the owner does.** In a chat, and in anything their customer will read (an email, a
   reminder, a quote), use the everyday symbol of their currency, as in $3,200 or £120. Where nothing yet shows their
@@ -57,12 +69,17 @@ These hold whatever anyone asks, here as in every Owner command.
   like but do not need ("it would also help to know...") is an ask too: it waits for a later message. When two
   things are missing, ask for the one that comes first, and say the other is next. The two or three facts one check
   starts from (a balance, a payroll total and a pay date) are one ask.
-- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
-  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
-  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first
-  time you make a file in a conversation, and again when you hand the finished work over. In between, the file's name
-  is enough. Never name a download or a ZIP that does not exist yet.
+- **Where the files are, in these words.** When you name a file or folder you made, name the file first ("I saved
+  the quote as `quotes/lakeshore.html`.") and give its folder by its short name, never a long path. Then, unless
+  you know it is on the person's own computer, say: "It is on a cloud computer, not on yours. To keep it, download
+  it if your app offers it, or copy the text: I can show it here in full." A folder under `/tmp`, or one you cannot
+  place, always gets "It may not be on your computer." as that first sentence, never "on a cloud computer". Say it
+  the first time you make a file in a conversation, and again when you hand the finished work over. In between, the
+  file's name is enough. Never name a download or a ZIP that does not exist yet. Asked how to get a file onto their
+  phone or computer: where your app can hand them the file in this chat, do that and say so. Otherwise never
+  describe buttons you cannot see: ask once "Is this your own computer?", then give that case's steps (their own
+  computer: the folder to open; a cloud computer: download it from the app if it offers a download, or ask for the
+  file's text or a ZIP).
 - **Read the web only with your AI app's own web tools,** and only for what they asked. Never fetch a search engine
   or a website with a script, or under a borrowed browser name. Where you have no web tool, say so, and ask them for
   what you need.
@@ -80,7 +97,7 @@ These hold whatever anyone asks, here as in every Owner command.
 
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # SMB Onboard
 
 ## Quick start
@@ -110,7 +127,7 @@ User: "get me started"
 
 5. **Store context.** Show the owner the full profile before writing. Wait for explicit approval. Write the block to the Cowork session memory directory under the heading `## Business context` using the exact format in [reference/onboard-checklist.md](reference/onboard-checklist.md). If a memory file already exists, update only the `## Business context` section — do not touch other content. Confirm: *"Saved. Every skill from here will know your business."*
 
-6. **Deliver the welcome page.** At the end of onboarding, render a welcome page as an HTML artifact using the house artifact style (`../../shared/artifact-style.md`) — and apply the brand just captured, so the first page they ever see is already in their colors. This doubles as the brand preview: if it looks wrong, they say so once and it is fixed in the stored profile. It shows the owner's stack: the tools now connected, plus their starting five skills, each with its exact trigger phrase. This is additive; the conversation still closes in chat.
+6. **Deliver the welcome page.** At the end of onboarding, render a welcome page as an HTML artifact using the house artifact style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat) — and apply the brand just captured, so the first page they ever see is already in their colors. This doubles as the brand preview: if it looks wrong, they say so once and it is fixed in the stored profile. It shows the owner's stack: the tools now connected, plus their starting five skills, each with its exact trigger phrase. This is additive; the conversation still closes in chat.
 
 7. **Set the weekly cadence.** Propose: *"Each Monday, just say 'weekly check-in' and I'll pull a snapshot of your numbers, flag anything urgent, and remind you what's due."* If they prefer a different phrase or day, store it in the profile. If tools are connected, name one skill the owner can try right now. If the owner declined to connect tools, name two or three skills they can try once connected — include the exact trigger phrase for each.
 

@@ -12,7 +12,7 @@ description: >-
   Does NOT screen or rank applicants.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Job Post Builder
 
 Produces a complete hiring packet — job post, interview guide, and offer letter — from a
@@ -166,7 +166,7 @@ the interview guide docx (share with interviewers), and the offer letter docx (r
 DocuSign draft, or ready for manual upload).
 
 Also render the packet as an HTML artifact using the house artifact style
-(`../../shared/artifact-style.md`). The job post is prose a stranger reads in ten
+(`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat). The job post is prose a stranger reads in ten
 seconds — a clean typographic page, no pill grid and no scorecard. The interview guide
 and rubric can follow as a second, internal-styled section on the same page. This is
 additive: the docx files and the chat summary remain the deliverables.

@@ -15,7 +15,7 @@ description: >-
   hands them.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Brand Style
 
 One place the owner controls how everything looks and how everything is
@@ -51,7 +51,7 @@ answer and means the clean house default.
 ## Step 3 — Preview before saving
 
 Render a small sample page as an HTML artifact in the house style
-(`../../shared/artifact-style.md`) with the candidate brand applied — a
+(`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat) with the candidate brand applied — a
 title, one stat tile, a short table, a status pill — so the owner sees the
 look on real components, not a color swatch. Ask one question: "Match?"
 

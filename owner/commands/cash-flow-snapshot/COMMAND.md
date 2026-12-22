@@ -11,7 +11,7 @@ description: >-
   Falls back to CSV upload when no connector is live.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME; its confidence band is a share of the expected inflows, as its own table says, where its formula took a share of the net, which put the low above the high whenever the net was negative. Changed for Owner 1.1 (2026-11-28): the high end of the range never assumes more collected than is owed, and with no payment history it runs from nobody paying to everyone paying. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME; its confidence band is a share of the expected inflows, as its own table says, where its formula took a share of the net, which put the low above the high whenever the net was negative. Changed for Owner 1.1 (2026-11-28): the high end of the range never assumes more collected than is owed, and with no payment history it runs from nobody paying to everyone paying. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Cash Flow Snapshot
 
 Produces a 30/60/90-day cash flow forecast with percentage-variance confidence
@@ -175,7 +175,7 @@ Save as `cash-flow-snapshot-[YYYY-MM-DD].xlsx`.
 **The forecast page** (always, alongside the chat summary — never instead of
 it), delivered per the owner's stored output preference — never default to a
 markdown file. Check the `## Business context` block's `Output preference`
-(shared style guide rule, `../../shared/artifact-style.md`):
+(shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the full forecast as an HTML page
   in the house style. The 30/60/90-day nets are stat tiles with the confidence

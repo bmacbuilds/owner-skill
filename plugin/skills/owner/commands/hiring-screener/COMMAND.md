@@ -18,7 +18,7 @@ description: >-
   buried in a hiring inbox.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Hiring Screener
 
 Turn an inbox full of applications into a short list the owner can act on today, scored fairly and defensibly.
@@ -107,7 +107,7 @@ When the owner picks someone, generate the onboarding checklist: paperwork, acco
 
 ## Deliver the shortlist as an artifact
 
-Alongside the chat summary, render the result as an HTML artifact using the house artifact style (`../../shared/artifact-style.md`): the ranked shortlist table with per-criterion rubric scores in mono tabular-nums, stage status pills (interview / maybe / no / cannot assess), and an interview-schedule panel. Candidate-facing draft replies stay out of the artifact — they live in the chat approval flow only. The artifact is additive; the short answer stays in chat.
+Alongside the chat summary, render the result as an HTML artifact using the house artifact style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat): the ranked shortlist table with per-criterion rubric scores in mono tabular-nums, stage status pills (interview / maybe / no / cannot assess), and an interview-schedule panel. Candidate-facing draft replies stay out of the artifact — they live in the chat approval flow only. The artifact is additive; the short answer stays in chat.
 
 ## Closing offer
 

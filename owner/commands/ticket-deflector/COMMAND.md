@@ -15,7 +15,7 @@ description: >-
   "I want a refund," "check my orders," or "anything about to blow up."
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Ticket Deflector
 
 ## Quick start
@@ -143,7 +143,7 @@ Fallback is unchanged: pasted text in, drafted reply out.
 
 ## Output
 
-**Deliver the drafted replies and the triage board per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+**Deliver the drafted replies and the triage board per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the run as an HTML page in the house style — in triage mode, each order a row with its status pill and dollar amount in tabular-nums; in reactive mode, the customer's situation up top. **Every drafted reply is a copy block** so the owner can copy it and send it by hand. Refund confirmations stay their own gate, never a button on the page.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why.

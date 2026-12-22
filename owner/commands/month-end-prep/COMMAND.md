@@ -16,7 +16,7 @@ description: >-
   month."
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Month End Prep
 
 ## Quick start
@@ -238,7 +238,7 @@ specs and PDF layout details.
 
 Also deliver the close as a page, per the owner's stored output preference —
 never default to a markdown file. Check the `## Business context` block's
-`Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+`Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the close as an HTML page in the
   house style — additive to the chat summary and the files, never a

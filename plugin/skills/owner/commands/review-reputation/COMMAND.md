@@ -17,7 +17,7 @@ description: >-
   them back," or "are customers happy."
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Review and Reputation
 
 Know what customers are saying, answer it in the owner's voice, and notice the ones quietly walking away.
@@ -97,7 +97,7 @@ Structure it in this order:
 
 A worked example is in `reference/examples/example-report.md`.
 
-Alongside the chat summary, deliver the report per the owner's stored output preference — never default to a markdown file. Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+Alongside the chat summary, deliver the report per the owner's stored output preference — never default to a markdown file. Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the report as an HTML page in the house style: a theme table with signal counts, verbatim-quote panels tagged to their sources, sentiment status pills, and the drafted-reply list with each reply beside the review it answers. The artifact is additive — the short answer and the approval flow stay in chat.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why. Approvals still happen in chat.

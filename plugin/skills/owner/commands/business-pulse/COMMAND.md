@@ -15,7 +15,7 @@ description: >-
   briefing routes to /owner-monday-brief, which runs this skill as its first link.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Business Pulse
 
 One prompt, one page. Pull live data from every connected tool, synthesize it into a single scannable brief, and surface the single most important thing to act on today. Do the work — don't ask the user to help find the data.
@@ -96,7 +96,7 @@ Writing rules:
 Alongside the chat pulse — never instead of it — deliver the full pulse per
 the owner's stored output preference — never default to a markdown file.
 Check the `## Business context` block's `Output preference` (shared style
-guide rule, `../../shared/artifact-style.md`):
+guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the pulse as an HTML page in the
   house style. Cash balance, MTD revenue, and weighted pipeline are stat tiles

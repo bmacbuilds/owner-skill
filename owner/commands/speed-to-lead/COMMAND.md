@@ -17,7 +17,7 @@ description: >-
   inquiry as readily as for a standing setup.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # Speed to Lead
 
 Answer every inbound inquiry fast, in the owner's voice, without the owner having to be at their desk.
@@ -127,7 +127,7 @@ If running on a schedule, produce a short digest: how many came in, how they sor
 
 Two numbers prove this skill works: the median time from inquiry to a draft the owner could approve, and how long the oldest draft has waited. Lead with both.
 
-**Deliver the digest and any drafts waiting for review per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`):
+**Deliver the digest and any drafts waiting for review per the owner's stored output preference — never default to a markdown file.** Check the `## Business context` block's `Output preference` (shared style guide rule, `../../shared/artifact-style.md`). Whichever it is, ask the owner before putting it online or into another app, even privately; until their yes, the page is a file in their folder or shown in this chat:
 
 - **Visual artifact (the default):** render the digest as an HTML page in the house style — the median response time as the lead stat tile, the four buckets as counts, and each inquiry as a row with its status pill. **Every draft still waiting for review is a copy block** (the style guide's copy-button component) so the owner can copy a reply and send it by hand.
 - **docx / md / notion / canva preference:** deliver the same content in that form — a DOCX or markdown file, a Notion page created via the connector (named destination, never overwriting), or a Canva Doc created via the Canva connector (a new design each run, named with the date; tables become lists); fall back to the visual artifact if Notion or Canva is not connected — and say that is why.

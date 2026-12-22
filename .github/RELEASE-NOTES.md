@@ -1,3 +1,13 @@
+# Owner 1.5.5
+
+- **Your documents stay yours.** Nothing goes online, even privately, until you say yes in that chat.
+- **Reminders nearer to send-ready:** signed, one line on what is still missing, a call script and a text version.
+- **It remembers your money picture** between chats, with the date the figures are from.
+- **A quote with no price asks your price first,** with no blanks in brackets.
+- **"Every command" comes in six plain groups.**
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/owner-skill
+
 # Owner 1.5.4
 
 - **Start faster:** `/owner` asks one question with four choices, and "can I make payroll?" gets a verdict from three numbers: what is in the bank, what payroll takes out, and the pay date.

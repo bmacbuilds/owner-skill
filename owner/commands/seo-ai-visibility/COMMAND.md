@@ -16,7 +16,7 @@ description: >-
   listings," or "I asked an AI about my industry and we weren't in the answer."
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation. -->
 # SEO and AI Visibility
 
 Make the business findable by search engines and by AI assistants, using open, published standards. Nothing here is a trick.
@@ -112,7 +112,7 @@ Apply in approved batches — 20 to 25 products at a time, shown before applying
 
 Export the audit, the files, and the drafted content so the owner can publish manually if they prefer. Manual publishing is a complete path, not a fallback.
 
-**Render the audit as an artifact — this skill is the flagship of the pattern.** Alongside the chat summary, never instead of it, build an HTML page using the house style (`../../shared/artifact-style.md`). The owner works from this page: a priority table ranking the top findings by impact, a status pill on each finding (good / warn / critical), and — the heart of it — a copy block for every fix the owner pastes elsewhere: the corrected robots.txt, the llms.txt, each JSON-LD block, each rewritten title and description. Everything the owner has to move by hand gets a Copy button.
+**Render the audit as an artifact — this skill is the flagship of the pattern.** Alongside the chat summary, never instead of it, build an HTML page using the house style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat). The owner works from this page: a priority table ranking the top findings by impact, a status pill on each finding (good / warn / critical), and — the heart of it — a copy block for every fix the owner pastes elsewhere: the corrected robots.txt, the llms.txt, each JSON-LD block, each rewritten title and description. Everything the owner has to move by hand gets a Copy button.
 
 Set a recheck date. Search and AI visibility move slowly — 30 days is the earliest a change shows up, and the owner should know that before they start refreshing anything.
 

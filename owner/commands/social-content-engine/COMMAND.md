@@ -18,7 +18,7 @@ description: >-
   to canva-creator; this skill owns the standing operation.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.5.5 (2026-12-22): its page is a file or shown in the chat, and goes online or into another app only after the owner's yes in that conversation; the calendar's Notion or Trello home is changed only after their yes. -->
 # Social Content Engine
 
 Keep the owner posting consistently, on brand, in their own voice, without them opening Canva.
@@ -122,9 +122,9 @@ Three limits hold:
 
 **Final checkpoint.** Show the queue, link to it, and confirm nothing goes out without the owner's say-so.
 
-Then deliver the content calendar as something the owner can look at, not just a table in chat:
+Then deliver the content calendar as something the owner can look at, not just a table in chat. A Notion page or a Trello board, even one recorded as the calendar's home, is created or updated only after the owner's yes in this conversation:
 
-- **Visual artifact (the default):** render the run in the house style (`../../shared/artifact-style.md`) — the posting calendar laid out as an actual calendar view (a week per row, a card per post with date, channel, theme, and path), a per-channel status pill on each card (staged / drafted / needs owner), and a staged-post panel per approved post showing the caption and where it is queued.
+- **Visual artifact (the default):** render the run in the house style (`../../shared/artifact-style.md`; ask the owner before putting it online, even privately: until their yes it is a file in their folder or shown in this chat) — the posting calendar laid out as an actual calendar view (a week per row, a card per post with date, channel, theme, and path), a per-channel status pill on each card (staged / drafted / needs owner), and a staged-post panel per approved post showing the caption and where it is queued.
 - **Notion, when the owner prefers it** (stored `notion` output preference, or they ask): create or update one standing calendar page via the connector — a database or table with the same columns — in a destination they name, never overwriting anything else. Update the same page on later runs rather than making a new one.
 - **Trello, when the owner prefers a board:** a list per week (or per channel, their call), a card per post carrying its date, caption, and status. Created with approval, kept current on each run, never deleting a card.
 

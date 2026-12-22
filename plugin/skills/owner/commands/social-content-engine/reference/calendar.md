@@ -1,3 +1,4 @@
+<!-- Changed for Owner 1.5.5 (2026-12-22): the calendar's Notion or Trello home is updated, and its page put online, only after the owner's yes in that conversation. -->
 # The standing calendar
 
 The calendar is what makes this a content operation rather than a one-off
@@ -12,7 +13,9 @@ put a `Home:` line at the top of that file recording where the owner views
 the calendar: `artifact` (default), `notion: <page name or link>`, or
 `trello: <board name>`. That line is how the choice survives between
 sessions — on every run, read it first and update that home, never a second
-one. If the file has no `Home:` line, the home is the artifact.
+one. A Notion or Trello home is updated only after the owner's yes in that
+conversation, and the artifact view is a file or a page shown in the chat,
+never put online without asking. If the file has no `Home:` line, the home is the artifact.
 
 If the `Home:` line names Notion or Trello but the connector is not
 available this run, keep the file current, deliver the artifact view, and
