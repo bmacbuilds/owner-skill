@@ -12,7 +12,7 @@ description: >-
   unpaid invoices.
 ---
 
-<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.1 (2026-11-28): with nothing connected it also asks, one at a time, for the last 14 days of payments and who usually pays late, the mail question is skipped when no mail is connected, and scoring names the connected ledger, not QuickBooks alone. -->
+<!-- Changed for Owner 1.0 (2026-11-27): this is the original skill's SKILL.md, with Owner's title and ask in its frontmatter and its allowed-tools, version and compatibility lines left out; its commands are named /owner-NAME. Changed for Owner 1.1 (2026-11-28): with nothing connected it also asks, one at a time, for the last 14 days of payments and who usually pays late, the mail question is skipped when no mail is connected, and scoring names the connected ledger, not QuickBooks alone. Changed for Owner 1.5.4 (2026-12-22): each reminder is handed back ready to send, with a link that opens it in the owner's own mail app, and a detail the owner has not given is left out, with no gap in brackets. -->
 # Invoice Chase
 
 ## Quick start
@@ -89,6 +89,8 @@ Do not ask again on subsequent runs. Stripe is not a setup question: when it is 
 ## No connectors at all
 
 Still works. Ask, one at a time: for the AR aging report as a CSV upload (or the overdue invoices typed in), then for the payments received in the last 14 days, then who usually pays late. Score and draft from those, and hand the reminders back for manual send. Same tone-matching, same output — one extra step for the owner.
+
+Hand each reminder back ready to send: no blanks in brackets, and, in a chat, a link under it that opens it in the owner's own mail app, `[Open this email, ready to send](mailto:?subject=...&body=...)`, with the subject and body percent-encoded (a space is `%20`, a new line `%0A`, `#` is `%23`, `&` is `%26`) and the customer's address after `mailto:` when the owner gave it. A reminder that changes gets a new link. Say once that a link only opens a draft: the owner presses send, and nothing has gone out.
 
 ## More sources
 

@@ -23,6 +23,13 @@ Changed for Owner 1.1 (2026-11-28):
   QuickBooks alone; its subject lines carry the currency code; and a detail the owner has not given is left as a gap.
 - plan-payroll's gate has a branch for payroll covered with little to spare.
 - The voice profile says what to do for an owner with no emails to give.
+Changed for Owner 1.5.4 (2026-12-22):
+- invoice-chase hands each reminder back ready to send, with a link that opens it in the owner's own mail app. An
+  amount is written as the owner writes it to customers, with the currency code only where that customer pays in
+  another currency, so its subject lines and its two example reminders say $ again, as the original did. A detail
+  the owner has not given is left out, not left as a gap in brackets.
+- plan-payroll, with nothing connected, gives its first verdict from three facts: what is in the bank, what payroll
+  takes out, and the pay date.
 Each changed file says so in its first line. The rest is unchanged.
 
 Owner's own files (its SKILL.md, the header of each command's page and its README) are under the MIT License in

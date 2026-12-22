@@ -1,3 +1,13 @@
+# Owner 1.5.4
+
+- **Start faster:** `/owner` asks one question with four choices, and "can I make payroll?" gets a verdict from three numbers: what is in the bank, what payroll takes out, and the pay date.
+- **Easier help:** "help" shows six plain groups of things to say. Say "every command" for all 44.
+- **Money written your way:** amounts use $ or your own symbol, in everything written for your customers.
+- **Reminders you can send with a tap:** each draft comes with a link that opens it in your own mail app, with no blanks to fill.
+- **Shorter replies in a chat,** and with no web search it says what it could not look up instead of guessing.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/owner-skill
+
 # Owner 1.5.3
 
 - **Plain links:** every link in the skill is a plain address now, with no tracking tags.

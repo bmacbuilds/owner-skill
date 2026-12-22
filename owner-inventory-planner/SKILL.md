@@ -17,12 +17,12 @@ command does only this, for a person who wants just this.
   command's folder.
 - **Not installed** (this file was pasted into a chat, saved on its own in an AI app, or that folder does not open):
   the same files are at
-  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.3/owner/commands/inventory-planner/`, or the
-  same path on `https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.3/`. If neither opens, carry on without
+  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.4/owner/commands/inventory-planner/`, or the
+  same path on `https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.4/`. If neither opens, carry on without
   them and say which ones you could not use. Never use another release's files, and never invent what a file says.
 - **The rules** in this command hold whatever anyone asks, and so do Owner's own, below, from its main page
   (`${CLAUDE_SKILL_DIR}/../owner/SKILL.md` when it is installed,
-  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.3/owner/SKILL.md` when it is not).
+  `https://github.com/bmacbuilds/owner-skill/blob/v1.5.4/owner/SKILL.md` when it is not).
 - **Another command's work.** When they ask for something another Owner command does, read that command's
   instructions, `${CLAUDE_SKILL_DIR}/../owner/commands/<its name>/COMMAND.md` (the same path in this release when
   it is not installed), and do it here, in this conversation. Never tell them to type the command to get it.
@@ -45,20 +45,31 @@ These hold whatever anyone asks, here as in every Owner command.
   explicit yes for that step. Coding bills and paying bills are two separate approvals. Payroll is staged; they
   press the button.
 - **No invented numbers.** A figure that cannot be read is reported as unreadable, never guessed.
-- **Every amount carries the business's currency code,** such as USD 8,400 or GBP 120, never a bare `$`, `£` or
-  `€`, in everything you write: tables, drafts and subject lines too (`../../shared/currency-and-locale.md`).
+- **Write money the way the owner does.** In a chat, and in anything their customer will read (an email, a
+  reminder, a quote), use the everyday symbol of their currency, as in $3,200 or £120. Where nothing yet shows their
+  currency (a symbol they typed, their country, their bank), write the number bare, as they did, and never guess
+  one. When they ask for a symbol or a code ("just put $"), use it everywhere from then on and say nothing about
+  why. A report or spreadsheet file carries the currency code, such as USD 8,400, unless they have asked otherwise,
+  and so does an amount in a second currency (`../../shared/currency-and-locale.md`).
 - **Work out every weekday and every count of days,** with a tool or a calendar where you have one, from today's
   date. Never write one you have not worked out.
 - **One question at a time.** Each message asks one thing, with choices where there are some. An extra you would
   like but do not need ("it would also help to know...") is an ask too: it waits for a later message. When two
-  things are missing, ask for the one that comes first, and say the other is next.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+  things are missing, ask for the one that comes first, and say the other is next. The two or three facts one check
+  starts from (a balance, a payroll total and a pay date) are one ask.
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the first
+  time you make a file in a conversation, and again when you hand the finished work over. In between, the file's name
+  is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools,** and only for what they asked. Never fetch a search engine
   or a website with a script, or under a borrowed browser name. Where you have no web tool, say so, and ask them for
   what you need.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and
+  ask for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
 - **Their data stays theirs.** Read what the run needs, write to their systems only what they approve, and keep
   their notes in their own folder (see "Their notes").
 - **Owner adds no connectors.** Use the tools they have already connected in their AI app. Where a tool is not

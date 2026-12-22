@@ -45,9 +45,13 @@ record or ask.
 
 ## Amounts
 
-- **ISO code prefix, always.** `GBP 1,240`, `AUD 18,400`, `USD 0.50`. Never a
-  bare `$`, `£`, or `€` in anything a skill emits: a bare symbol is ambiguous
-  across four dollar currencies and renders wrong in a mono column.
+- **ISO code prefix in report and spreadsheet files.** `GBP 1,240`,
+  `AUD 18,400`, `USD 0.50`: a bare symbol is ambiguous across four dollar
+  currencies and renders wrong in a mono column.
+- **The owner's way wins.** In a chat, and in anything their customer will
+  read (an email, a reminder, a quote), an amount carries the everyday symbol,
+  `$3,200` or `£120`, or is written bare where the currency is not yet known.
+  When the owner asks for a symbol or a code, use it everywhere from then on.
 - **The currency is the stored one.** Every amount a skill emits is in the
   business's `Currency`. A processor that settles in another currency (a
   Stripe payout in EUR to a GBP business) is shown in its own currency with
