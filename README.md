@@ -1,8 +1,8 @@
-# Owner
+# Owner Skill for Claude and ChatGPT
 
-Help running a small business, in Claude or ChatGPT: cash and payroll, bills, invoices, leads, contracts and a Monday brief.
+Run your small business with Claude or ChatGPT. These 44 free small business skills help with cash and payroll, bills, invoices, bookkeeping, taxes, leads, contracts and a Monday brief.
 
-Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+**To start:** paste this link into Claude or ChatGPT, then say what you want: https://github.com/bmacbuilds/owner-skill
 
 Bonus: claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
 
@@ -19,10 +19,12 @@ Its instructions, in one plain text file: https://raw.githubusercontent.com/bmac
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
 
+Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
+
 <!-- Every command: written by Skill Lab's Kit (kit/command_list.py) from MORE.md. Change it there. -->
 ## Every command
 
-Owner is one skill, `/owner`, and each of its 44 commands also works on its own: type the command, or say the words. In a chat with Owner, say "help" for the short version, or "every command" to see this list.
+Owner has 44 small business skills for Claude and ChatGPT. Type the command, or say the words. In a chat with Owner, say "help" for the short version, or "every command" to see this list.
 
 | Command | Or say |
 |---|---|
@@ -70,3 +72,15 @@ Owner is one skill, `/owner`, and each of its 44 commands also works on its own:
 | `/owner-brand-style` | Update my brand |
 | `/owner-build-agent` | Automate this |
 | `/owner-build-connector` | Connect a tool that has no connector |
+
+## Questions people ask
+
+**Can Claude or ChatGPT help me run my small business?** Yes. Paste what you have, such as unpaid invoices or this month's bills, and say what you need.
+
+**Does it pay bills or send invoices by itself?** No. Nothing is paid or sent until you say yes.
+
+**Does it replace my accountant?** No. It gets your books and tax papers ready for them.
+
+**Is it free?** Yes, it is free and open source. You use your own Claude or ChatGPT.
+
+**Do I have to install anything?** No. Paste the link above to start. To have `/owner` ready in Claude Code, [install it](MORE.md#install-update-and-remove).
