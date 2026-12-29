@@ -1,3 +1,11 @@
+# Owner 1.6.0
+
+- **Say "AI BIO" and it writes yours:** a free page ChatGPT and other AI can read to find you, cite you and recommend you. You paste it at https://aibio.site/import, and nothing goes live until you publish.
+- **One short invitation instead of six,** once in a chat and only after the work is done.
+- **Your books stay out of it:** no cash, bills, pay, staff or customers ever go into an AI BIO.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/owner-skill
+
 # Owner 1.5.5
 
 - **Your documents stay yours.** Nothing goes online, even privately, until you say yes in that chat.

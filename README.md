@@ -4,7 +4,7 @@ Help running a small business, in Claude or ChatGPT: cash and payroll, bills, in
 
 Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
-Bonus: claim your free AI Bio so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
+Bonus: claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
 
 ## What would you like to do?
 
@@ -13,7 +13,7 @@ Bonus: claim your free AI Bio so ChatGPT and other AI can find you, cite you and
 3. **Go through my bills.** Paste them, or a list of what is due. It sorts them; nothing is paid until you say yes.
 4. **Show me what Owner can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.5.5/owner/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/owner-skill/v1.6.0/owner/SKILL.md
 
 **What it sends:** nothing to us. Owner has no server, no account, no analytics and no tracking.
 
